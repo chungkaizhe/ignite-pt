@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IGNITE PT | Personal Training</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+    overflow-x:hidden;
+}
+
+section{
+    padding:80px 10%;
+}
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:rgba(0,0,0,.7);
+    backdrop-filter:blur(12px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:800;
+    color:#00ff88;
+}
+
+nav a{
+    color:white;
+    margin-left:30px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00ff88;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+}
+
+.hero-text{
+    max-width:550px;
+}
+
+.hero h1{
+    font-size:65px;
+    line-height:1.1;
+}
+
+.hero span{
+    color:#00ff88;
+}
+
+.hero p{
+    margin:25px 0;
+    font-size:20px;
+    color:#cfcfcf;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#00ff88;
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:40px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+.hero img{
+    width:500px;
+    border-radius:30px;
+    box-shadow:0 0 40px rgba(0,255,136,.35);
+}
+
+.title{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:50px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#161616;
+    padding:40px;
+    border-radius:20px;
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:#1f1f1f;
+}
+
+.card h2{
+    color:#00ff88;
+    margin-bottom:20px;
+}
+
+.price{
+    font-size:42px;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.info{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.box{
+    background:#161616;
+    padding:40px;
+    border-radius:20px;
+}
+
+.box h3{
+    color:#00ff88;
+    margin-bottom:15px;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#aaa;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+padding-top:120px;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero img{
+width:100%;
+}
+
+}
+
+</style>
+
+</head>
+<body>
+
+<nav>
+
+<div class="logo">IGNITE PT</div>
+
+<div>
+<a href="#pricing">Pricing</a>
+<a href="#info">Info</a>
+<a href="#contact">Join</a>
+</div>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Stop Scrolling.<br><span>Start Training.</span></h1>
+
+<p>
+Build muscle, lose fat, gain confidence.
+Personal coaching designed for busy students and young professionals.
+</p>
+
+<a href="#pricing" class="btn">View Prices</a>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80">
+
+</section>
+
+<section id="pricing">
+
+<h1 class="title">Pricing</h1>
+
+<div class="cards">
+
+<div class="card">
+
+<h2>Starter</h2>
+
+<div class="price">$50</div>
+
+<p>1 Personal Training Session</p>
+
+</div>
+
+<div class="card">
+
+<h2>Popular</h2>
+
+<div class="price">$180</div>
+
+<p>4 Sessions</p>
+
+<p>Nutrition Advice</p>
+
+</div>
+
+<div class="card">
+
+<h2>Transformation</h2>
+
+<div class="price">$650</div>
+
+<p>16 Sessions</p>
+
+<p>Workout Programme</p>
+
+<p>Weekly Check-ins</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="info">
+
+<h1 class="title">Everything You Need</h1>
+
+<div class="info">
+
+<div class="box">
+
+<h3>Opening Hours</h3>
+
+<p>Monday – Friday</p>
+<p>7:00 AM – 10:00 PM</p>
+
+<br>
+
+<p>Saturday</p>
+<p>8:00 AM – 8:00 PM</p>
+
+<br>
+
+<p>Sunday</p>
+<p>Closed</p>
+
+</div>
+
+<div class="box">
+
+<h3>Location</h3>
+
+<p>123 Fitness Street</p>
+
+<p>Orchard Road</p>
+
+<p>Singapore 238888</p>
+
+</div>
+
+<div class="box">
+
+<h3>Why Choose Us?</h3>
+
+<p>✔ Certified Coaches</p>
+<p>✔ Custom Workout Plans</p>
+<p>✔ Beginner Friendly</p>
+<p>✔ Results You Can See</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h1 class="title">Ready To Level Up?</h1>
+
+<center>
+
+<p style="font-size:22px;margin-bottom:30px;">
+Book your first session today.
+</p>
+
+<a href="#" class="btn">Book Now</a>
+
+</center>
+
+</section>
+
+<footer>
+
+© 2026 IGNITE PT • Built for the next generation.
+
+</footer>
+
+</body>
+</html>
